@@ -2,4 +2,4 @@
 
 2. Next, open the "Extensions" page (chrome://extensions/) in the browser and turn on the "Developer mode".
 
-3. Click on the "Load unpacked" button and select the web-scrobber/src directory located at the place you have saved the source.
+3. Click on the "Load unpacked" button and select the `ucr_mfa_crx-master` directory located at the place you have saved the source.
